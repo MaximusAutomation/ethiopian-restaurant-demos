@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Concept Demos</title>
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background: #f5f2ed;
+      color: #222;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1.5rem;
+    }
+
+    .container {
+      max-width: 760px;
+      width: 100%;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 0.6rem;
+    }
+
+    .header p {
+      font-size: 0.95rem;
+      color: #666;
+      max-width: 520px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    .cards {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 1.5rem 1.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      text-decoration: none;
+      color: inherit;
+      transition: box-shadow 0.18s, border-color 0.18s;
+    }
+
+    .card:hover {
+      box-shadow: 0 6px 20px rgba(0,0,0,0.09);
+      border-color: #bbb;
+    }
+
+    .card-body {}
+
+    .card-name {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 0.3rem;
+    }
+
+    .card-meta {
+      font-size: 0.82rem;
+      color: #888;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      margin-bottom: 0.5rem;
+    }
+
+    .card-desc {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.55;
+    }
+
+    .card-arrow {
+      font-size: 1.4rem;
+      color: #bbb;
+      flex-shrink: 0;
+    }
+
+    .card:hover .card-arrow { color: #888; }
+
+    .notice {
+      text-align: center;
+      margin-top: 2.5rem;
+      font-size: 0.82rem;
+      color: #aaa;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      <h1>Restaurant Concept Demos</h1>
+      <p>Concept demo sites built for cold outreach to Ethiopian restaurants in California. Not affiliated with the restaurants listed. Share via direct link only.</p>
+    </div>
+
+    <div class="cards">
+
+      <a class="card" href="/rahel/">
+        <div class="card-body">
+          <div class="card-meta">Los Angeles &nbsp;&middot;&nbsp; Vegan Ethiopian</div>
+          <div class="card-name">Rahel Ethiopian Vegan Cuisine</div>
+          <div class="card-desc">The only all-vegan Ethiopian restaurant on Fairfax Avenue in Little Ethiopia. Known for its daily buffet and 25-year neighborhood presence.</div>
+        </div>
+        <div class="card-arrow">&rsaquo;</div>
+      </a>
+
+      <a class="card" href="/admas/">
+        <div class="card-body">
+          <div class="card-meta">Oakland &nbsp;&middot;&nbsp; Ethiopian &amp; Eritrean</div>
+          <div class="card-name">Admas Ethiopian and Eritrean</div>
+          <div class="card-desc">Black-owned restaurant in Oakland's Dimond District serving both Ethiopian and Eritrean cuisine side by side on Park Boulevard.</div>
+        </div>
+        <div class="card-arrow">&rsaquo;</div>
+      </a>
+
+      <a class="card" href="/zara/">
+        <div class="card-body">
+          <div class="card-meta">Oakland &nbsp;&middot;&nbsp; Ethiopian &amp; Eritrean</div>
+          <div class="card-name">Zara Restaurant</div>
+          <div class="card-desc">Downtown Oakland restaurant at 1009 Clay Street, two blocks from City Hall. Serves Ethiopian and Eritrean cuisine with strong office-catering potential.</div>
+        </div>
+        <div class="card-arrow">&rsaquo;</div>
+      </a>
+
+    </div>
+
+    <div class="notice">
+      Concept demos built for cold outreach &mdash; not affiliated with the restaurants.<br>
+      Designed by Nahom Wodajo. Share via direct link only.
+    </div>
+  </div>
+
+</body>
+</html>
